@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fr3d.com.tw/sitemap.xml
